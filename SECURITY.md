@@ -1,14 +1,14 @@
 # Security Policy
 
-https://www.cloudflare.com/disclosure
+This default policy applies only to independently maintained Endless Technologies projects. Repository-specific security policies take precedence. Upstream projects and services are governed by their own disclosure policies.
 
-## Reporting a Vulnerability
+## Reporting a vulnerability
 
-* https://hackerone.com/cloudflare
-  * All Cloudflare products are in scope for reporting. If you submit a valid report on bounty-eligible assets through our disclosure program, we will transfer your report to our private bug bounty program and invite you as a participant.
-* `mailto:security@cloudflare.com`
-  * If you'd like to encrypt your message, please do so within the the body of the message. Our email system doesn't handle PGP-MIME well.
-  * https://www.cloudflare.com/gpg/security-at-cloudflare-pubkey-06A67236.txt
+- Use the repository's GitHub Security tab and private vulnerability reporting, if enabled.
+- If that is unavailable, use a verified private maintainer contact published by the repository or [Endless Technologies](https://endless-technologies.tech/). Request a private reporting channel before sharing sensitive details.
+- Do not publish exploit details, credentials, customer data or private traces in issues, pull requests or discussions.
+- Include the affected repository, version or commit, impact, and minimal safe reproduction steps.
 
-All abuse reports should be submitted to our Trust & Safety team through our dedicated page: https://www.cloudflare.com/abuse/
+No bug bounty, testing authorization, response-time guarantee or permission to access third-party systems is implied. Restrict testing to systems and data you are authorized to use.
 
+This policy supersedes the imported Cloudflare template for this account only; original Git history remains intact.
